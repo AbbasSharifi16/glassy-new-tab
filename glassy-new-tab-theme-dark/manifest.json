@@ -1,0 +1,99 @@
+{
+  "manifest_version": 3,
+  "name": "Glassy New Tab Theme – Dark",
+  "version": "1.0.0",
+  "description": "Frosted-glass dark theme with soft wave wallpaper. Pairs with the Glassy New Tab extension.",
+  "theme": {
+    "images": {
+      "theme_frame": "images/frame.png",
+      "theme_frame_inactive": "images/frame_inactive.png",
+      "theme_toolbar": "images/toolbar.png",
+      "theme_tab_background": "images/tab_background.png",
+      "theme_ntp_background": "images/ntp_background.jpg"
+    },
+    "colors": {
+      "frame": [
+        34,
+        34,
+        40
+      ],
+      "frame_inactive": [
+        40,
+        40,
+        44
+      ],
+      "toolbar": [
+        38,
+        38,
+        42
+      ],
+      "tab_text": [
+        245,
+        245,
+        247
+      ],
+      "tab_background_text": [
+        200,
+        200,
+        210
+      ],
+      "tab_background_text_inactive": [
+        140,
+        140,
+        148
+      ],
+      "bookmark_text": [
+        228,
+        228,
+        234
+      ],
+      "toolbar_button_icon": [
+        225,
+        225,
+        232
+      ],
+      "toolbar_text": [
+        235,
+        235,
+        240
+      ],
+      "omnibox_background": [
+        255,
+        255,
+        255,
+        0.08
+      ],
+      "omnibox_text": [
+        245,
+        245,
+        247
+      ],
+      "ntp_background": [
+        16,
+        16,
+        30
+      ],
+      "ntp_text": [
+        245,
+        245,
+        247
+      ],
+      "ntp_link": [
+        100,
+        170,
+        255
+      ]
+    },
+    "tints": {
+      "buttons": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}

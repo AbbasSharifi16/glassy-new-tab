@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>New Tab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="scheme.js"></script>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div class="wall" aria-hidden="true"></div>
+
+  <div class="seg glass" id="seg" role="radiogroup" aria-label="Appearance">
+    <span class="thumb" aria-hidden="true"></span>
+    <button type="button" role="radio" data-v="auto">Auto</button>
+    <button type="button" role="radio" data-v="light">Light</button>
+    <button type="button" role="radio" data-v="dark">Dark</button>
+  </div>
+
+  <button type="button" id="done" class="done glass" hidden>Done</button>
+
+  <div class="home">
+    <!-- Left: clock, search and widgets -->
+    <aside class="today" aria-label="Today">
+      <header class="clock">
+        <div id="time"></div>
+        <div id="date"></div>
+      </header>
+
+      <form id="search" class="glass search" data-interactive autocomplete="off">
+        <svg class="sicon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+        <input id="q" type="text" placeholder="Search or enter website" aria-label="Search or enter website" autofocus spellcheck="false">
+      </form>
+
+      <section class="widget glass" id="w-cal">
+        <h3><span class="wicon red"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>Calendar</h3>
+        <div class="cal">
+          <div class="cal-day"><div id="cal-wd"></div><div id="cal-num"></div></div>
+          <div class="cal-grid" id="cal-grid"></div>
+        </div>
+      </section>
+
+      <section class="widget glass" id="w-weather">
+        <h3><span class="wicon blue"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 11 3.5 3.5 0 0 0 7 18z"/></svg></span>Weather<button type="button" class="wlink" id="wx-set">Change</button></h3>
+        <div class="wx" id="wx">
+          <div class="wx-art" id="wx-art"></div>
+          <div class="wx-text"><div class="wx-city" id="wx-city"></div><div class="wx-sub" id="wx-sub"></div></div>
+          <button type="button" class="wx-temp" id="wx-temp" title="Switch °F / °C"><span id="wx-now"></span><small id="wx-hl"></small></button>
+        </div>
+        <form class="wx-form" id="wx-form" hidden>
+          <input id="wx-q" type="text" placeholder="City, e.g. West Lafayette" spellcheck="false">
+          <div class="wx-results" id="wx-results"></div>
+        </form>
+      </section>
+    </aside>
+
+    <!-- Right: app icons -->
+    <section class="board" id="board" aria-label="Apps">
+      <div class="pages" id="pages"></div>
+    </section>
+  </div>
+
+  <div class="dots glass" id="dots" hidden></div>
+  <nav class="dock glass" id="dock" aria-label="Dock"></nav>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="sheet glass" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+    <form id="sheet-form" autocomplete="off">
+      <h2 id="sheet-title">Add Link</h2>
+      <div class="prev empty"><img id="f-preview" alt=""></div>
+      <label>Website<input id="f-url" type="text" placeholder="example.com" spellcheck="false"></label>
+      <label>Name<input id="f-name" type="text" placeholder="Filled in for you"></label>
+      <label class="check"><input id="f-dock" type="checkbox"> Keep in Dock</label>
+      <div class="status" id="f-status" aria-live="polite"></div>
+      <div class="row">
+        <button type="button" id="f-remove" class="btn danger">Remove</button>
+        <button type="button" id="f-refresh" class="btn">Refresh Icon</button>
+        <span class="grow"></span>
+        <button type="button" id="f-cancel" class="btn">Cancel</button>
+        <button type="submit" id="f-save" class="btn primary">Add</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="lens.js"></script>
+  <script src="menu.js"></script>
+  <script src="newtab.js"></script>
+  <script src="widgets.js"></script>
+  <script src="apps.js"></script>
+</body>
+</html>

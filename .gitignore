@@ -1,0 +1,7 @@
+# Built upload packages: make them from the folders (see STORE-LISTING.md)
+upload/
+*.zip
+
+# Browser cache files created when a theme is loaded unpacked
+Cached Theme.pak
+store-assets/
