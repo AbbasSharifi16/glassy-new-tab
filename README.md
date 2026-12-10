@@ -25,7 +25,6 @@ A glass home screen for every new tab in Chrome and Microsoft Edge: app icons, a
 | `glassy-new-tab-extension/` | The extension (Manifest V3) |
 | `glassy-new-tab-theme-light/`, `glassy-new-tab-theme-dark/` | Matching browser themes |
 | `docs/` | Privacy policy, published with GitHub Pages |
-| `STORE-LISTING.md` | Store listing text and submission steps |
 
 ## Credits
 
